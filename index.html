@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Shopping Discount System</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    label { display: block; margin-top: 10px; }
+    button { margin-top: 15px; padding: 10px 15px; }
+    .result { margin-top: 20px; padding: 10px; border: 1px solid #ccc; }
+  </style>
+</head>
+<body>
+      <script src="./shopping.js"></script>
+    
+  </script>
+  <h2>🛒 Online Shopping Discount System</h2>
+
+  <form id="checkoutForm">
+    <label>
+      Number of Items:
+      <input type="number" id="cartItems" value="3" min="0">
+    </label>
+
+    <label>
+      Total Amount (₹):
+      <input type="number" id="totalAmount" value="2500" min="0">
+    </label>
+
+    <label>
+      Delivery Location:
+      <select id="deliveryCity">
+        <option value="Local">Local</option>
+        <option value="Outside">Outside</option>
+      </select>
+    </label>
+
+    <label>
+      Payment Method:
+      <select id="paymentChoice">
+        <option value="1">UPI</option>
+        <option value="2">Credit Card</option>
+        <option value="3">Cash on Delivery (COD)</option>
+      </select>
+    </label>
+
+    <button type="button" onclick="processCheckout()">Checkout</button>
+  </form>
+
+  <div class="result" id="resultBox"></div>
+
+
+</body>
+</html>
